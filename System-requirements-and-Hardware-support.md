@@ -5,6 +5,7 @@ You will need:
 * Windows 98 or above (Windows 2000 or above to emulate keys in DirectInput games or use multiple fake cursors - * Windows XP or above to get input from multiple mice or keyboards individually or to read some special keys).
 * DirectX 8 or above.
 * There is other optional software you might need for certain features. See the download page for links to download them. Joystick emulation requires PPJoy. Speech requires SAPI 5.1 with microsoft recogniser.
+
 You don't need any special hardware.
 
 ## Hardware Supported
