@@ -5,3 +5,5 @@ GlovePIE is a program that was once developed by Carl Kenner. He does not appear
 If the original author (or whoever owns the copyright to this program) wishes for this to be taken down, please contact me. 
 
 I copied the information from Carl Kenner's site here since the site is beginning to fall apart. 
+
+The program supposedly moved to [http://glovepie.org/glovepie.php](http://glovepie.org/glovepie.php)but this site no longer works. 
