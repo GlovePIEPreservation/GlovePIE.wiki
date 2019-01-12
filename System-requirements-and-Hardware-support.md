@@ -29,3 +29,22 @@ You don't need any special hardware.
 * Intersense trackers: InterTrax, InertiaCube, IS-300, IS-600, IS-900, IS-1200, etc.
 * WorldViz PPT trackers (all versions)
 * GameTrak (only as a joystick, no direct support)
+
+
+## Vista (and Windows 7)
+
+**NEW!** 64 bit operating systems may have trouble installing and using PPJoy. That's due to a Microsoft "feature" that only allows drivers made by companies, not individuals, to be used on 64 bit.
+
+**NEW!** GlovePIE 0.45 will run as administrator by default. You can run it as a normal user by editing or deleting the external manifest files. But if you want to emulate keys and the mouse in fullscreen games on Windows Vista or above then you need administrator access. If you don’t run it as administrator, the keys and mouse will not be emulated. This is a security feature of Windows Vista.
+
+If you use the “Rower” object you also need to run it as administrator.
+
+Note that running programs as administrator is less secure, since it allows them to do whatever they want to your system. But it is no less secure than running them on XP.
+
+On Vista, you can’t install the Mike and Mary speech synthesis voices, so don’t try. You also won’t have access to the “Sam” voice. You only have Anna, unless you bought Windows Ultimate in which case you might be able to get Lili.
+
+In recent versions of GlovePIE, Speech recognition should now work the same on Vista as it did on XP. The speech recognition window will no longer appear, and you will no longer execute random windows commands and randomly delete files, etc. while you are playing a game. It will however waste resources if you are also using other speech programs at the same time. If you want the speech recognition window to appear, and to randomly execute dangerous commands, you can choose “Vista Shared Speech Recogniser” from the Troubleshooter menu.
+
+**NEW!** The minimize-to-tray button is no longer in the caption. It has been moved down to the menu bar. So you should be able to run GlovePIE properly with themes enabled now.
+
+GlovePIE has not been tested on Windows 7 yet. (Note from Ravbug: I have tested this on Windows 10 and so far it works correctly)
