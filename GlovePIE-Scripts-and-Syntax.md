@@ -27,13 +27,13 @@ The most common kind of statement in GlovePIE is the assignment statement.
 
 It has one of the following forward syntaxes:
 
-LValue  =  expression [ ; ]
+`LValue  =  expression [ ; ]`
 
-LValue := expression [ ; ]
+`LValue := expression [ ; ]`
 
 or the following backwards syntax:
 
-expression => LValue [ ; ]
+`expression => LValue [ ; ]`
 
 
 These statements all set the LValue to the value of the expression.
@@ -41,8 +41,8 @@ If it is inside an IF statement then it will always set the value.
 If it is not inside an IF statement then it will ONLY set the LValue when the expression changes.
 This means you can set a variable, such as a key, several times:
 
-Ctrl = var.a  
-Ctrl = var.b  
+`Ctrl = var.a  `
+`Ctrl = var.b  `
 
 Which has a similar effect to:  Ctrl = var.a or var.b
 
