@@ -1,4 +1,4 @@
-[Jump to Fake Cursors](https://github.com/Ravbug/GlovePIE/wiki/Mouse,-Fake-Cursors,-and-Touchpad#fake-cursors)
+[Jump to Fake Cursors](https://github.com/Ravbug/GlovePIE/wiki/Mouse,-Fake-Cursors,-and-Touchpad#fake-cursors)  
 [Jump to Touchpad](https://github.com/Ravbug/GlovePIE/wiki/Mouse,-Fake-Cursors,-and-Touchpad#touchpad)
 
 # Mouse
