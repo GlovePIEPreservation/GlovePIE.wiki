@@ -12,9 +12,9 @@ Comments can have the following syntax:
 
 `// This is a comment`
 
-`/* This is a multi-line comment  `
-   `It goes over multiple lines  `
-   `like this  */  `
+`/* This is a multi-line comment  `  
+   `It goes over multiple lines  `  
+   `like this  */  `  
 
 `’ This is a BASIC style comment`
 `REM This is also a BASIC style comment`
