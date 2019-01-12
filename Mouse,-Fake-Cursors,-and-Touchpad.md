@@ -1,3 +1,6 @@
+[Jump to Fake Cursors](https://github.com/Ravbug/GlovePIE/wiki/Mouse,-Fake-Cursors,-and-Touchpad#fake-cursors)
+[Jump to Touchpad](https://github.com/Ravbug/GlovePIE/wiki/Mouse,-Fake-Cursors,-and-Touchpad#touchpad)
+
 # Mouse
 
 A computer can have several mice, track-pads, track-balls and other such devices attached. But it only has one real mouse cursor. Also most games only see a single mouse, called the “system mouse”. The system mouse is an imaginary combination of all the hardware mice and track-pads put together. Moving any mouse to the left will move the “system mouse” and the on-screen mouse pointer to the left. Pressing any mouse’s left button will be seen as clicking the left button on the “system mouse”.
