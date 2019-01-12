@@ -51,11 +51,11 @@ The expressions can be any complicated mathematics that you want, or just anothe
 **Mathematical assignment statements**
 
 If you want to add something to a value, you have always been able to say:
-LValue = LValue + expression
+`LValue = LValue + expression`
 
 But now you can write the same thing a shorter way, like in C and Java:
 
-LValue += expression
+`LValue += expression`
 
 Both ways change LValue by adding expression onto it.
 There are also other ways to increase a value, see the “Increment statements” section below.
@@ -70,44 +70,44 @@ You can do that with IF statements.
 
 If statements can have one of the following syntaxes:
 
-if condition then statement [ ; ]  
+`if condition then statement [ ; ]  `
 
-if ( condition ) [then] statement [ ; ]  
+`if ( condition ) [then] statement [ ; ]  `
 
-if condition [then] [begin] [ { ]  
-  statement [ ; ]  
-  statement [ ; ]  
-  ...  
-[ } ] [end [if]] [ ; ]
+`if condition [then] [begin] [ { ]  `  
+  `statement [ ; ]  `  
+  `statement [ ; ]  `  
+  `...  `  
+`[ } ] [end [if]] [ ; ]`  
 
-if condition [then] [begin] [ { ]  
-  statement [ ; ]  
-  statement [ ; ]  
-  ...  
-[ } ] [end] else [begin] [ { ]  
-  statement [ ; ]  
-  statement [ ; ]  
-  ...  
-[ } ] [end [if]] [ ; ]  
+`if condition [then] [begin] [ { ]  `  
+  `statement [ ; ]  `  
+  `statement [ ; ]  `  
+  `...  `  
+`[ } ] [end] else [begin] [ { ]  `  
+  `statement [ ; ]  `  
+  `statement [ ; ]  `  
+  `...  `  
+`[ } ] [end [if]] [ ; ]  `  
 
 
-if condition [then] [begin] [ { ]  
-  statement [ ; ]  
-  statement [ ; ]  
-  ...  
-[ } ] [end] (else if|elseif) condition2 [then] [begin] [ { ]  
-  statement [ ; ]  
-  statement [ ; ]  
-  ...  
-[ } ] [end] (else if|elseif) condition3 [then] [begin] [ { ]  
-  statement [ ; ]  
-  statement [ ; ]  
-  ...  
-[ } ] [end] else [begin] [ { ]  
-  statement [ ; ]  
-  statement [ ; ]  
-  ...  
-[ } ] [end [if]] [ ; ]  
+`if condition [then] [begin] [ { ]  `  
+  `statement [ ; ]  `  
+  `statement [ ; ]  `   
+  `...  `  
+`[ } ] [end] (else if|elseif) condition2 [then] [begin] [ { ]  `  
+  `statement [ ; ]  `  
+  `statement [ ; ]  `  
+  `...  `  
+`[ } ] [end] (else if|elseif) condition3 [then] [begin] [ { ]  `  
+  `statement [ ; ]  `  
+  `statement [ ; ]  `  
+  `...  `  
+`[ } ] [end] else [begin] [ { ]  `  
+  `statement [ ; ]  `  
+  `statement [ ; ]  `  
+  `...  `  
+`[ } ] [end [if]] [ ; ]  `  
 
 
 
