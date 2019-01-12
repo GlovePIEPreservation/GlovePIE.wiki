@@ -63,7 +63,9 @@ Set the background color to either [r, g, b] or 0xRRGGBB
 
 Stereoscopic 3D support has been removed in protest against MTBS3D.com (the Stereoscopic gaming organization) banning me.
 
-So Cam.Stereo, Cam.ScreenDepth, and Cam.EyeSeparation no longer work. (Note from Ravbug: These might work in GLovePIE 0.43, which you can download by changing the branch on this repo.)
+So Cam.Stereo, Cam.ScreenDepth, and Cam.EyeSeparation no longer work. 
+
+*(Note from Ravbug: These might work in GLovePIE 0.43, which you can download by changing the branch on this repo.)*
 
 ## Camera Lens
 
