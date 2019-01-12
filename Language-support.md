@@ -1,10 +1,10 @@
-*NEW!* GlovePIE 0.45 now features full Unicode support on Windows 2000/XP/Vista. Files are saved as UTF-8.
+**NEW!** GlovePIE 0.45 now features full Unicode support on Windows 2000/XP/Vista. Files are saved as UTF-8.
 
-*NEW!* If your currency settings, or your chosen language, are set to use the comma instead of the full stop for a decimal point, then you can use either a full stop or a comma as a decimal point in GlovePIE scripts. But when you want to put a real comma after a number, make sure you put a space after the comma (or before it).
+**NEW!** If your currency settings, or your chosen language, are set to use the comma instead of the full stop for a decimal point, then you can use either a full stop or a comma as a decimal point in GlovePIE scripts. But when you want to put a real comma after a number, make sure you put a space after the comma (or before it).
 
-*NEW!* Variables can now have non-latin names. But they can’t begin with a number, even if it is a non-western number.
+**NEW!** Variables can now have non-latin names. But they can’t begin with a number, even if it is a non-western number.
 
-*NEW!* Numbers can be written in Chinese characters, but currently only when they are 2 characters or shorter.
+**NEW!** Numbers can be written in Chinese characters, but currently only when they are 2 characters or shorter.
 
 GlovePIE can be translated into other languages, but no sample ini files are included, so it will be hard for you to work out if you don’t have files from an earlier version. Sorry. This will not only translate the menus, but unlike other programming languages, it can also translate the scripting language. So language keywords, names of objects and names of properties of objects can all be translated. You can also translate some of the punctuation. Some languages can use commas as decimal points. So be careful. Those languages still use commas as commas too. So they (usually) need a space after the comma if it is not a decimal point and it is not obvious.
 
