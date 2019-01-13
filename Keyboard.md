@@ -3,28 +3,28 @@ You can read or write to the keyboard using the keyboard object, or just by usin
 You can emulate keys that don’t actually exist on your keyboard if you want. For example the multimedia keys, or the Excel key, etc.
 
 Keyboard emulation will now trigger the auto-repeat you normally get when you hold down a key on a real keyboard. Although you can disable this if you want. To disable it, set:
-Keyboard.RepeatFakeKeys = False
+`Keyboard.RepeatFakeKeys = False`
 
 Normally a keyboard will only repeat the most recent key that you pressed. GlovePIE will simulate that same behaviour by default. If you hate that feature, and wish you could move diagonally in Notepad by holding two keys at once, you can disable it like this:
 
-Keyboard.RepeatMultipleFakeKeys = False
+`Keyboard.RepeatMultipleFakeKeys = False`
 
 By default GlovePIE will use the same key repeat rate as your real keyboard. But you can tell GlovePIE to repeat keys at a different rate if you prefer:
 
-Keyboard.RepeatRate = 10 Hz
+`Keyboard.RepeatRate = 10 Hz`
 
 It is measured in Hz (Hz just means times per second).
 
 Like a real keyboard, keys don't start repeating until after a delay. After the delay it will start repeating. You can set the delay like this:
 
-Keyboard.RepeatDelay = 0.4 seconds 
+`Keyboard.RepeatDelay = 0.4 seconds `
 
 A very cool feature is that you can now swallow keys. When you swallow keys, other programs will not be able to read them. Only GlovePIE will be able to read them.
 
 For example:
 
-A = swallow(Left)
-D = swallow(Right)
+`A = swallow(Left)`  
+`D = swallow(Right)`  
 
 This means that when you press the Left arrow key the game won't receive the left arrow key, but it will receive the A key. If you didn't use swallow, the game would receive both the real key (Left) and the fake key (A).
 
@@ -38,15 +38,15 @@ Unless you are using Windows 9x, the keyboard keys will be the actual physical k
 
 Keyboard values, for example the F1 key can be set or read in various ways:
 
-Keyboard.F1
-Key.F1
-F1
+`Keyboard.F1`  
+`Key.F1`  
+`F1`  
 
 There are also special ways of writing key combinations:
 
-^C
-Ctrl+C
-Ctrl and C
+`^C`  
+`Ctrl+C`  
+`Ctrl and C`  
 
 Also most keys have multiple names, which include most of the abbreviations you see written on the keys, as well as the full names. So just the guess key names and you will be fine.
 
@@ -64,11 +64,11 @@ You can read from multiple keyboards with GlovePIE, if you have Windows XP. You 
 
 Just put a number after the word keyboard, like this:
 
-midi.BassDrum1 = keyboard2.Enter
+`midi.BassDrum1 = keyboard2.Enter`
 
 It uses RawInput instead of DirectInput for reading multiple keyboards, so sometimes you can get better or worse results just by changing one of your “keyboard”s to a “keyboard1” so that it uses RawInput instead. You only need to mention keyboard1 once in your script to force it to use RawInput. RawInput will conflict with some exclusive-mode DirectInput software.
 
-You can tell how many keyboards there are with Keyboard.Count. You can tell whether a keyboard exists with Keyboard2.Exists.
+You can tell how many keyboards there are with `Keyboard.Count.` You can tell whether a keyboard exists with `Keyboard2.Exists.`
 
 ## Keys that can’t be used
 ### F Lock
@@ -90,7 +90,7 @@ You can also simulate Unicode characters. This allows you to make typing program
 
 The possible values are the word “Unicode” followed by the four hexadecimal digits for that character. See www.unicode.org for tables. For example, to type the Greek letter alpha when the user presses the joystick button:
 
-key.Unicode03B1 = joystick.button1
+`key.Unicode03B1 = joystick.button1`  
 
 This may not work on all programs or on all operating systems. 
 The TypeUnicode command also send a string of characters by the same method. Although those characters sent by TypeUnicode can currently only be Ansi characters since GlovePIE strings are still Ansi. But they will be sent via the same Unicode messages.
@@ -165,8 +165,8 @@ Note that the MyPictures, MyMusic, and LogOff keys can’t be read properly.
 
 The PlayPause, MediaStop, PrevTrack, and NextTrack keys only work for the correct duration if you have XP and your script includes multiple keyboards, or enables RawInput. For example:
 
-key.RawInput = true
-debug = PlayPause
+`key.RawInput = true`  
+`debug = PlayPause`  
 
 Will show correctly when the PlayPause key is released.
 
@@ -178,24 +178,24 @@ If you have an Acer laptop, you can now use the Euro and Dollar keys (near the a
 
 eg.
 
-ppjoy.digital0 = Euro
-ppjoy.digital1 = Dollar
+`ppjoy.digital0 = Euro`  
+`ppjoy.digital1 = Dollar`  
 
 Emulating these new keys will not type a euro or dollar sign, although some games may allow them to be used as game keys. To type a dollar sign, use Unicode0024. To type a Euro sign, use Unicode20AC. This is not a new feature.
 
-Unicode0024 = Wiimote.A
-Unicode20AC = Wiimote.B
+`Unicode0024 = Wiimote.A`  
+Unicode20AC = Wiimote.B`  
 ### Other Keys
 Other keys can be specified by their names or by their hexadecimal scan codes, like this:
 
-key.Scan5B
+`key.Scan5B`
 
 ### Left, Right or Don’t Care
 Keys with Left or Right versions, like Shift or Control, can be specified like this:
 
-LeftShift
-RightShift
-Shift
+`LeftShift`  
+`RightShift`  
+`Shift`   
 
 If you just say Shift it will respond to either Shift key.
 
