@@ -11,11 +11,11 @@ The computer ignores them.
 Comments can have the following syntax:
 
 `// This is a comment`
-
-`/* This is a multi-line comment  `  
-   `It goes over multiple lines  `  
-   `like this  */  `  
-
+```
+/* This is a multi-line comment  
+   It goes over multiple lines  
+   like this  */    
+```
 `’ This is a BASIC style comment`
 `REM This is also a BASIC style comment`
 
@@ -73,42 +73,43 @@ If statements can have one of the following syntaxes:
 `if condition then statement [ ; ]  `
 
 `if ( condition ) [then] statement [ ; ]  `
-
-`if condition [then] [begin] [ { ]  `  
-  `statement [ ; ]  `  
-  `statement [ ; ]  `  
-  `...  `  
-`[ } ] [end [if]] [ ; ]`  
-
-`if condition [then] [begin] [ { ]  `  
-  `statement [ ; ]  `  
-  `statement [ ; ]  `  
-  `...  `  
-`[ } ] [end] else [begin] [ { ]  `  
-  `statement [ ; ]  `  
-  `statement [ ; ]  `  
-  `...  `  
-`[ } ] [end [if]] [ ; ]  `  
-
-
-`if condition [then] [begin] [ { ]  `  
-  `statement [ ; ]  `  
-  `statement [ ; ]  `   
-  `...  `  
-`[ } ] [end] (else if|elseif) condition2 [then] [begin] [ { ]  `  
-  `statement [ ; ]  `  
-  `statement [ ; ]  `  
-  `...  `  
-`[ } ] [end] (else if|elseif) condition3 [then] [begin] [ { ]  `  
-  `statement [ ; ]  `  
-  `statement [ ; ]  `  
-  `...  `  
-`[ } ] [end] else [begin] [ { ]  `  
-  `statement [ ; ]  `  
-  `statement [ ; ]  `  
-  `...  `  
-`[ } ] [end [if]] [ ; ]  `  
-
+```
+if condition [then] [begin] [ { ]   
+  statement [ ; ]    
+  statement [ ; ]    
+  ...  `  
+[ } ] [end [if]] [ ; ]  
+```
+```
+if condition [then] [begin] [ { ]    
+  statement [ ; ]    
+  statement [ ; ]    
+  ...   
+[ } ] [end] else [begin] [ { ]  
+  statement [ ; ]    
+  statement [ ; ]    
+  ...    
+[ } ] [end [if]] [ ; ]   
+```
+```
+if condition [then] [begin] [ { ]    
+  statement [ ; ]   
+  statement [ ; ]  
+  ...    
+[ } ] [end] (else if|elseif) condition2 [then] [begin] [ { ]    
+  statement [ ; ]   
+  statement [ ; ]    
+  ...    
+[ } ] [end] (else if|elseif) condition3 [then] [begin] [ { ]    
+  statement [ ; ]    
+  statement [ ; ]    
+  ...    
+[ } ] [end] else [begin] [ { ]   
+  statement [ ; ]    
+  statement [ ; ]    
+   ...    
+[ } ] [end [if]] [ ; ]  
+```
 
 
 **WHILE loops**
@@ -127,11 +128,12 @@ The syntax is one of the following:
 
 `while ( condition ) [do] statement [ ; ]`  
 
-`while condition [do] [begin] [ { ]  `  
-  `statement [ ; ]  `  
-  `statement [ ; ]  `  
-  `...  `  
-`[ } ] [end [while]] [ ; ]  `  
+```
+while condition [do] [begin] [ { ]   
+  statement [ ; ]    
+  statement [ ; ]   
+  ...    
+[ } ] [end [while]] [ ; ]    
 
 If you make a mistake and create an infinite loop, then it will give up after a fifth of a second and speak "infinite loop".
 
@@ -148,20 +150,20 @@ The entire for loop will be executed in one go. You can't use it to wait for som
 The syntax is one of the following:
 
 `for variable (=|:=) InitialValue (to|downto) FinalValue [step amount] do statement [ ; ]`
-
-`for variable (=|:=) InitialValue (to|downto) FinalValue [step amount] [do] [begin] [ { ]  `  
-  `statement [ ; ]  `  
-  `statement [ ; ]  `  
-  `...  `  
-`[ } ] [end [for]]  `  
-
+```
+for variable (=|:=) InitialValue (to|downto) FinalValue [step amount] [do] [begin] [ { ]    
+  statement [ ; ]    
+  statement [ ; ]   
+  ...    
+[ } ] [end [for]]    
+```
 `for ( initialization ; condition ; increment ) [do] statement [ ; ]  `
 
-`for ( initialization ; condition ; increment ) [do] [begin] [ { ]  `  
-  `statement [ ; ]  `  
-  `statement [ ; ]  `  
-  `...`  
-`[ } ] [end [for]]  `  
+for ( initialization ; condition ; increment ) [do] [begin] [ { ]    
+  statement [ ; ]  
+  statement [ ; ]    
+  ...
+[ } ] [end [for]]   
 
 If you make a mistake and create an infinite loop, then it will give up after a fifth of a second and speak "infinite loop".
 
