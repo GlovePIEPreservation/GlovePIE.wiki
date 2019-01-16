@@ -1,5 +1,5 @@
-[Jump to TrackIR](https://github.com/Ravbug/GlovePIE/wiki/_new#trackir)  
-[Jump to HAT-Track](https://github.com/Ravbug/GlovePIE/wiki/_new#hat-track)
+[Jump to TrackIR](https://github.com/Ravbug/GlovePIE/wiki/Virtual-Reality-HMDs,-TrackIR,-HAT-Track#trackir)  
+[Jump to HAT-Track](https://github.com/Ravbug/GlovePIE/wiki/Virtual-Reality-HMDs,-TrackIR,-HAT-Track#hat-track)
 
 # Virtual Reality HMDs
 
