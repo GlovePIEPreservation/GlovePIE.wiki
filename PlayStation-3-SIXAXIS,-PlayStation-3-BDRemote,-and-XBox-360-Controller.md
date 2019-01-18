@@ -1,5 +1,5 @@
-[Jump to PlayStation BDRemote](https://github.com/Ravbug/GlovePIE/wiki/PlayStation-3-SIXAXIS,-PlayStation-3-BDRemote,-and-XBox-360-Controller#xbox360-controller)  
-[Jump to XBox360 Controller](https://github.com/Ravbug/GlovePIE/wiki/PlayStation-3-SIXAXIS,-PlayStation-3-BDRemote,-and-XBox-360-Controller#playstation-3-bdremote)
+[Jump to PlayStation BDRemote](https://github.com/Ravbug/GlovePIE/wiki/PlayStation-3-SIXAXIS,-PlayStation-3-BDRemote,-and-XBox-360-Controller#playstation-3-bdremote)
+[Jump to XBox360 Controller](https://github.com/Ravbug/GlovePIE/wiki/PlayStation-3-SIXAXIS,-PlayStation-3-BDRemote,-and-XBox-360-Controller#xbox360-controller)  
 
 # PlayStation 3 SIXAXIS
 
