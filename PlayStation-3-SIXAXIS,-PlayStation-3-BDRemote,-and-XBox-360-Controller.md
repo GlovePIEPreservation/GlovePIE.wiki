@@ -1,3 +1,6 @@
+[Jump to PlayStation BDRemote](https://github.com/Ravbug/GlovePIE/wiki/PlayStation-3-SIXAXIS,-PlayStation-3-BDRemote,-and-XBox-360-Controller#xbox360-controller)  
+[Jump to XBox360 Controller](https://github.com/Ravbug/GlovePIE/wiki/PlayStation-3-SIXAXIS,-PlayStation-3-BDRemote,-and-XBox-360-Controller#playstation-3-bdremote)
+
 # PlayStation 3 SIXAXIS
 
 The SIXAXIS, or PS3 Controller, is intended to be a wireless Bluetooth HID device, which can also connect via a USB charge cable.
